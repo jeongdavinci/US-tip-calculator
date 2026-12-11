@@ -1,0 +1,1 @@
+GitHub 저장소 Code > Add file > Upload files 에서 index.html, sw.js, manifest.webmanifest, icon-192.png, icon-512.png 다섯 파일을 저장소 최상위에 업로드하세요. README.txt는 업로드하지 않아도 됩니다. 기존 index.html은 덮어씁니다. Commit changes 후 Pages 배포가 끝나면 웹사이트를 온라인에서 한 번 열고, 홈 화면에 추가하세요. 폰트는 온라인에서 처음 로드되어 캐시됩니다. 브라우저 캐시 삭제/앱 데이터 삭제 후에는 다시 온라인 로드가 필요합니다. 환율 갱신에는 인터넷이 필요합니다.
